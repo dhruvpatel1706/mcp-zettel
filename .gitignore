@@ -24,12 +24,6 @@ env/
 .env
 .env.local
 
-# Claude Code tooling (not shipped)
-.claude/
-CLAUDE.md
-CLAUDE.local.md
-AGENTS.md
-
 # Zettel store (personal — never commit)
 .mcp-zettel/
 notes/
